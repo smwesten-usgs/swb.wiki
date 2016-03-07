@@ -1,4 +1,4 @@
-# SERIOUS BUG in SWB compiled between June and November, 2013.
+# BUG in SWB compiled between June and November, 2013.
 
 We have discovered a rather serious bug in the SWB code that causes incorrect _**tabular values**_ to be output when using *INACTIVE CELLS*. To be clear, the problem only affects results obtained when one or more gridcells are inactivated. Gridded outputs are not affected.
 
